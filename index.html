@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>CodeBuddy Hero Section</title>
+
+  <!-- CodeBuddy Hero CSS -->
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<!-- Demo class only. Do not add this body class to the live website unless needed. -->
+<body class="cb-codebuddy-demo-page">
+
+  <!--
+    CodeBuddy Hero Section
+    ------------------------------------------------------------
+    Live website / Webflow integration:
+    1. Paste only this <section class="cb-luxury-hero">...</section> where the hero should appear.
+    2. Load styles.css after your site's main stylesheet.
+    3. Load script.js with defer before </body>.
+  -->
+<section class="cb-luxury-hero" aria-label="CodeBuddy luxury hero">
+    <div class="cb-noise" aria-hidden="true"></div>
+    <div class="cb-aurora one" aria-hidden="true"></div>
+    <div class="cb-aurora two" aria-hidden="true"></div>
+    <div class="cb-aurora three" aria-hidden="true"></div>
+
+      <!-- Header / Navigation -->
+    <nav class="cb-nav" aria-label="Main navigation">
+      <a class="cb-brand" href="#" aria-label="CodeBuddy home">
+        <img class="cb-brand-img" src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNjM0IiBoZWlnaHQ9IjExOSIgdmlld0JveD0iMCAwIDYzNCAxMTkiIGZpbGw9Im5vbmUiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+CjxwYXRoIGQ9Ik0xNjcuMDgxIDg1LjMwNTNDMTUzLjA0MiA4NS4zMDUzIDE0Mi44NzMgNzQuNzggMTQyLjk4OCA2MC4yNjQzQzE0Mi45ODggNDUuNzQ4NiAxNTMuMDQyIDM1LjMzODkgMTY3LjA4MSAzNS4zMzg5QzE3OC40NjMgMzUuMzM4OSAxODcuODgxIDQyLjUxIDE4OS42MTQgNTIuMzk5MkwxODIuMjE5IDUzLjM4MjRDMTgwLjU0MyA0Ni42NzM5IDE3NC4yNDYgNDIuMjIwOSAxNjcuMTk3IDQyLjIyMDlDMTU3Ljc3OSA0Mi4yMjA5IDE1MC40OTkgNDkuNjIzMyAxNTAuNjE1IDYwLjI2NDNDMTUwLjYxNSA3MS4wMjEgMTU3LjY2NCA3OC40MjM0IDE2Ny4wODEgNzguNDIzNEMxNzQuMzA0IDc4LjQyMzQgMTgwLjQ4NiA3My45MTI1IDE4Mi4yNzcgNjcuNDM1NEwxODkuNzg4IDY4LjQxODVDMTg3LjcwOCA3OC4yNDk5IDE3OC4xNzUgODUuMzA1MyAxNjcuMDgxIDg1LjMwNTNaTTIxOS4yNTQgODUuMzA1M0MyMDQuNjk0IDg1LjMwNTMgMTk0LjQxIDc0Ljk1MzUgMTk0LjQxIDYwLjI2NDNDMTk0LjQxIDQ1LjU3NTEgMjA0LjY5NCAzNS4zMzg5IDIxOS4yNTQgMzUuMzM4OUMyMzMuODE0IDM1LjMzODkgMjQ0LjA5OCA0NS42OTA4IDI0NC4wOTggNjAuMjY0M0MyNDQuMDk4IDc0LjgzNzggMjMzLjc1NiA4NS4zMDUzIDIxOS4yNTQgODUuMzA1M1pNMjE5LjI1NCA3OC40MjM0QzIyOS4yNSA3OC40MjM0IDIzNi40NzIgNzAuNzg5NiAyMzYuNDcyIDYwLjI2NDNDMjM2LjQ3MiA0OS43MzkgMjI5LjI1IDQyLjIyMDkgMjE5LjI1NCA0Mi4yMjA5QzIwOS4yNTkgNDIuMjIwOSAyMDIuMDM3IDQ5Ljg1NDYgMjAyLjAzNyA2MC4yNjQzQzIwMi4wMzcgNzAuNjc0IDIwOS4yMDEgNzguNDIzNCAyMTkuMjU0IDc4LjQyMzRaTTI3Mi42OTggODUuMzA1M0MyNTkuMTIgODUuMzA1MyAyNDguNzIxIDc0Ljc4IDI0OC43MjEgNjAuMjY0M0MyNDguNzIxIDQ1Ljc0ODYgMjU5LjA2MyAzNS4zMzg5IDI3Mi42NCAzNS4zMzg5QzI4MC4wMzYgMzUuMzM4OSAyODYuMjE4IDM4LjQ2MTggMjg5LjU2OSA0NC4wNzE1SDI5MC40OTNWMTYuMDgxMUgyOTguMTJWODMuNDU0N0gyOTAuNDkzVjc2LjI4MzZIMjg5LjU2OUMyODYuMTYgODEuOTUxMSAyODAuMjA5IDg1LjI0NzUgMjcyLjY5OCA4NS4yNDc1Vjg1LjMwNTNaTTI3My41MDcgNzguNDIzNEMyODMuMzg3IDc4LjQyMzQgMjkwLjY2NyA3MC40NDI2IDI5MC42NjcgNjAuMjY0M0MyOTAuNjY3IDUwLjA4NiAyODMuNDQ1IDQyLjIyMDkgMjczLjUwNyA0Mi4yMjA5QzI2My41NjkgNDIuMjIwOSAyNTYuMjg5IDUwLjA4NiAyNTYuMjg5IDYwLjI2NDNDMjU2LjI4OSA3MC40NDI2IDI2My42MjcgNzguNDIzNCAyNzMuNTA3IDc4LjQyMzRaTTMzMC4wNzEgODUuMzA1M0MzMTUuNTY5IDg1LjMwNTMgMzA1LjE2OSA3NC41NDg3IDMwNS4xNjkgNTkuNzQzOEMzMDUuMTY5IDQ0LjkzOSAzMTUuNDUzIDM1LjMzODkgMzI5LjcyNCAzNS4zMzg5QzM0My45OTUgMzUuMzM4OSAzNTMuOTkxIDQ1LjYzMjkgMzUzLjk5MSA1OS44MDE2QzM1My45OTEgNjAuNzI3IDM1My45OTEgNjEuODI1NyAzNTMuODc1IDYyLjgwODlIMzEyLjkxMUMzMTQuMDA5IDcyLjE3NzYgMzIwLjc2OSA3OC40MjM0IDMzMC4yNDQgNzguNDIzNEMzMzcuMTIgNzguNDIzNCAzNDMuMTg2IDc0Ljk1MzUgMzQ2LjA3NSA2OS40NTk1TDM1Mi4zNzMgNzIuNjQwMkMzNDguNjE3IDgwLjUwNTMgMzQwLjI5NyA4NS4zMDUzIDMzMC4wMTMgODUuMzA1M0gzMzAuMDcxWk0zMTMuMDI3IDU2LjE1ODNIMzQ2LjAxN0MzNDQuNjMxIDQ3LjgzMDUgMzM4LjE2IDQyLjIyMDkgMzI5LjMyIDQyLjIyMDlDMzIwLjQ4IDQyLjIyMDkgMzE0LjI5OCA0Ny44MzA1IDMxMy4wMjcgNTYuMTU4M1pNMzg2LjQ2MSA4NS4zMDUzQzM3OC44MzUgODUuMzA1MyAzNzIuODg0IDgyLjAwODkgMzY5LjUzMyA3Ni4zNDE0SDM2OC43MjRWODMuNTEyNkgzNjEuMDk3VjE2LjA4MTFIMzY4LjcyNFY0NC4wNzE1SDM2OS41MzNDMzcyLjk0MiAzOC40NjE4IDM3OS4xMjQgMzUuMzM4OSAzODYuNTc3IDM1LjMzODlDNDAwLjAzOSAzNS4zMzg5IDQxMC4zODEgNDUuODA2NCA0MTAuMzgxIDYwLjI2NDNDNDEwLjM4MSA3NC43MjIyIDM5OS45MjMgODUuMzA1MyAzODYuNDYxIDg1LjMwNTNaTTM4NS42NTMgNzguNDIzNEMzOTUuNTMyIDc4LjQyMzQgNDAyLjgxMiA3MC42MTYxIDQwMi44MTIgNjAuMjY0M0M0MDIuODEyIDQ5LjkxMjUgMzk1LjU5IDQyLjIyMDkgMzg1LjY1MyA0Mi4yMjA5QzM3NS43MTUgNDIuMjIwOSAzNjguNDM1IDUwLjA4NiAzNjguNDM1IDYwLjI2NDNDMzY4LjQzNSA3MC40NDI2IDM3NS42NTcgNzguNDIzNCAzODUuNjUzIDc4LjQyMzRaTTQ1MS4yMyAzNy4xMzE3SDQ1OC44NTZWODMuNDU0N0g0NTEuMjNWNzcuMTUxMUg0NTAuMzA1QzQ0Ny4xMjggODIuMTgyNCA0NDEuODcgODUuMTMxOCA0MzUuODAzIDg1LjEzMThDNDIzLjk1OSA4NS4xMzE4IDQxNi41NjMgNzYuNjMwNiA0MTYuNTYzIDY0Ljc3NTJWMzcuMTg5NUg0MjQuMTlWNjQuNzc1MkM0MjQuMTkgNzIuNjQwMiA0MjguNzU0IDc4LjI0OTkgNDM2LjcyOCA3OC4yNDk5QzQ0NC43MDEgNzguMjQ5OSA0NTEuMjMgNzIuMjkzMiA0NTEuMjMgNjQuMTM5VjM3LjE4OTVWMzcuMTMxN1pNNDkwLjA1NiA4NS4zMDUzQzQ3Ni40NzggODUuMzA1MyA0NjYuMDc4IDc0Ljc4IDQ2Ni4wNzggNjAuMjY0M0M0NjYuMDc4IDQ1Ljc0ODYgNDc2LjQyMSAzNS4zMzg5IDQ4OS45OTggMzUuMzM4OUM0OTcuMzk0IDM1LjMzODkgNTAzLjU3NiAzOC40NjE4IDUwNi45MjcgNDQuMDcxNUg1MDcuODUxVjE2LjA4MTFINTE1LjQ3OFY4My40NTQ3SDUwNy44NTFWNzYuMjgzNkg1MDYuOTI3QzUwMy41MTggODEuOTUxMSA0OTcuNTY3IDg1LjI0NzUgNDkwLjA1NiA4NS4yNDc1Vjg1LjMwNTNaTTQ5MC44NjUgNzguNDIzNEM1MDAuNzQ1IDc4LjQyMzQgNTA4LjAyNSA3MC40NDI2IDUwOC4wMjUgNjAuMjY0M0M1MDguMDI1IDUwLjA4NiA1MDAuODAyIDQyLjIyMDkgNDkwLjg2NSA0Mi4yMjA5QzQ4MC45MjcgNDIuMjIwOSA0NzMuNjQ3IDUwLjA4NiA0NzMuNjQ3IDYwLjI2NDNDNDczLjY0NyA3MC40NDI2IDQ4MC45ODUgNzguNDIzNCA0OTAuODY1IDc4LjQyMzRaTTU0Ni41MDQgODUuMzA1M0M1MzIuOTI3IDg1LjMwNTMgNTIyLjUyNyA3NC43OCA1MjIuNTI3IDYwLjI2NDNDNTIyLjUyNyA0NS43NDg2IDUzMi44NjkgMzUuMzM4OSA1NDYuNDQ3IDM1LjMzODlDNTUzLjg0MiAzNS4zMzg5IDU2MC4wMjQgMzguNDYxOCA1NjMuMzc1IDQ0LjA3MTVINTY0LjNWMTYuMDgxMUg1NzEuOTI2VjgzLjQ1NDdINTY0LjNWNzYuMjgzNkg1NjMuMzc1QzU1OS45NjYgODEuOTUxMSA1NTQuMDE1IDg1LjI0NzUgNTQ2LjUwNCA4NS4yNDc1Vjg1LjMwNTNaTTU0Ny4zMTMgNzguNDIzNEM1NTcuMTkzIDc4LjQyMzQgNTY0LjQ3MyA3MC40NDI2IDU2NC40NzMgNjAuMjY0M0M1NjQuNDczIDUwLjA4NiA1NTcuMjUxIDQyLjIyMDkgNTQ3LjMxMyA0Mi4yMjA5QzUzNy4zNzUgNDIuMjIwOSA1MzAuMDk2IDUwLjA4NiA1MzAuMDk2IDYwLjI2NDNDNTMwLjA5NiA3MC40NDI2IDUzNy40MzMgNzguNDIzNCA1NDcuMzEzIDc4LjQyMzRaTTU4NS43OTMgMTAzLjk4NUM1ODMuNDgyIDEwMy45ODUgNTgwLjU5MyAxMDMuNDA3IDU3OC40NTUgMTAyLjUzOVY5NS44MzA3QzU4MC41MzUgOTYuNjQwMyA1ODIuODQ2IDk3LjIxODYgNTg0LjU3OSA5Ny4yMTg2QzU5MS40NTUgOTcuMjE4NiA1OTMuMzA0IDg5Ljg3NCA1OTYuMDE5IDgzLjM5NjlMNTc1LjM5MyAzNy4xODk1SDU4My4zNjZMNTk5LjE5NyA3My4zOTJINjAwLjEyMkw2MTMuNjk5IDM3LjE4OTVINjIxLjg0Nkw2MDMuNTMgODQuMjA2NUM1OTkuNDI4IDk0LjUwMDUgNTk1LjczIDEwNC4wNDMgNTg1LjczNSAxMDQuMDQzTDU4NS43OTMgMTAzLjk4NVoiIGZpbGw9IiMwMEMzODYiLz4KPHBhdGggZD0iTTYyNi4wNDEgODMuNzg4OEM2MjMuMTg1IDgzLjc4ODggNjIxLjE1IDgxLjc4NzYgNjIxLjE1IDc4Ljk1MjVDNjIxLjE1IDc2LjE3NzEgNjIzLjE4NSA3NC4xNDAxIDYyNi4wNDEgNzQuMTQwMUM2MjguOTIxIDc0LjE0MDEgNjMwLjk1NiA3Ni4xMjk0IDYzMC45NTYgNzguOTUyNUM2MzAuOTU2IDgxLjc4NzYgNjI4LjkyMSA4My43ODg4IDYyNi4wNDEgODMuNzg4OFpNNjI2LjA1MyA4My4xMjE3QzYyOC40OTMgODMuMTIxNyA2MzAuMjE4IDgxLjM5NDUgNjMwLjIxOCA3OC45NTI1QzYzMC4yMTggNzYuNTcwMiA2MjguNDkzIDc0LjgxOTEgNjI2LjA1MyA3NC44MTkxQzYyMy42MTMgNzQuODE5MSA2MjEuODg4IDc2LjU3MDIgNjIxLjg4OCA3OC45NTI1QzYyMS44ODggODEuMzk0NSA2MjMuNjEzIDgzLjEyMTcgNjI2LjA1MyA4My4xMjE3Wk02MjQuODE1IDgxLjg1OTFINjI0LjA1NFY3NS45NTA3SDYyNi42MzZDNjI3LjczMSA3NS45NTA3IDYyOC41NTIgNzYuNzEzMSA2MjguNTUyIDc3Ljc2MTRDNjI4LjU1MiA3OC43NjIgNjI3LjczMSA3OS40NzY3IDYyNi42MzYgNzkuNDc2N0g2MjYuNkw2MjguNTA1IDgxLjg1OTFINjI3LjUyOUw2MjUuNzMyIDc5LjUwMDVINjI0LjgxNVY4MS44NTkxWk02MjQuODE1IDc2LjYxNzhWNzguODU3M0g2MjYuNTI5QzYyNy4yNTUgNzguODU3MyA2MjcuNzkxIDc4LjQyODQgNjI3Ljc5MSA3Ny43NDk0QzYyNy43OTEgNzcuMDcwNSA2MjcuMjMxIDc2LjYxNzggNjI2LjUyOSA3Ni42MTc4SDYyNC44MTVaIiBmaWxsPSIjMDBDMzg2Ii8+CjxnIGNsaXAtcGF0aD0idXJsKCNjbGlwMF8xMF80NzgpIj4KPHBhdGggZD0iTTgzLjM2MjQgMjguODg1OUg2NC4yNTAzTDU1LjM2ODggMTcuNjg5MkgzNS40MTM1QzE1LjkwOCAxNy42ODkyIDAgMzMuNjEyMSAwIDUzLjE5MjNDMCA3Mi43NzI0IDE1LjkwOCA4OC42OTU0IDM1LjQ2OTggODguNjk1NEg1NC41MjU2TDYzLjQwNzEgOTkuODkySDgzLjQxODZDMTAyLjk4IDk5Ljg5MiAxMTguODg4IDgzLjk2OTEgMTE4Ljg4OCA2NC4zODlDMTE4Ljg4OCA0NC44MDg4IDEwMi45OCAyOC44ODU5IDgzLjQxODYgMjguODg1OUg4My4zNjI0Wk0zNS40Njk4IDM1LjQxMjZINTQuMDc1OUw2Mi45NTc0IDQ2LjYwOTNIODMuNDE4NkM5My4xOTk1IDQ2LjYwOTMgMTAxLjE4MiA1NC41OTg5IDEwMS4xODIgNjQuMzg5QzEwMS4xODIgNzQuMTc5IDkzLjE5OTUgODIuMTY4NiA4My40MTg2IDgyLjE2ODZINjQuNzU2Mkw1NS44NzQ3IDcwLjk3MkgzNS40Njk4QzI1LjY4ODkgNzAuOTcyIDE3LjcwNjggNjIuOTgyNCAxNy43MDY4IDUzLjE5MjNDMTcuNzA2OCA0My40MDIyIDI1LjY4ODkgMzUuNDEyNiAzNS40Njk4IDM1LjQxMjZaIiBmaWxsPSIjMDBDMzg2Ii8+CjwvZz4KPGRlZnM+CjxjbGlwUGF0aCBpZD0iY2xpcDBfMTBfNDc4Ij4KPHJlY3Qgd2lkdGg9IjExOC44ODgiIGhlaWdodD0iMTE5IiBmaWxsPSJ3aGl0ZSIvPgo8L2NsaXBQYXRoPgo8L2RlZnM+Cjwvc3ZnPgo=" alt="CodeBuddy" />
+      </a>
+
+      <div class="cb-menu" aria-label="Site menu">
+        <a href="#studio">Studio</a>
+        <a href="#solutions">Solutions</a>
+        <a href="#for">Who It's For</a>
+        <a href="#cases">Case Studies</a>
+        <a href="#resources">Resources</a>
+        <a href="#pricing">Pricing</a>
+      </div>
+
+      <div class="cb-nav-actions">
+        <a class="cb-nav-login" href="#login">Log In</a>
+        <a class="cb-nav-cta" href="#schedule">Schedule a Meeting</a>
+      </div>
+    </nav>
+
+        <!-- Animated portal and service cards -->
+    <div class="cb-hero-art" aria-label="Animated CodeBuddy background gateway">
+      <div class="cb-bg-scene" id="cbBgScene">
+        <div class="cb-portal-grid" aria-hidden="true"></div>
+        <div class="cb-horizon" aria-hidden="true"></div>
+        <div class="cb-road" aria-hidden="true"></div>
+        <div class="cb-orbit three" aria-hidden="true"></div>
+        <div class="cb-orbit" aria-hidden="true"></div>
+        <div class="cb-orbit two" aria-hidden="true"></div>
+        <span class="cb-orbit-dot d1" aria-hidden="true"></span>
+        <span class="cb-orbit-dot d2" aria-hidden="true"></span>
+        <span class="cb-orbit-dot d3" aria-hidden="true"></span>
+
+        <div class="cb-portal-logo" aria-hidden="true">
+          <div class="cb-portal-halo"></div>
+          <svg viewBox="0 0 118.888 119">
+            <defs>
+              <linearGradient id="cbPortalGradient" x1="0" y1="0" x2="118.888" y2="119" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#b9fff0" />
+                <stop offset="0.42" stop-color="#5debc9" />
+                <stop offset="1" stop-color="#02c98c" />
+              </linearGradient>
+              <filter id="cbPortalBlur" x="-50%" y="-50%" width="200%" height="200%">
+                <feGaussianBlur stdDeviation="3.2" result="blur"/>
+                <feMerge>
+                  <feMergeNode in="blur"/>
+                  <feMergeNode in="SourceGraphic"/>
+                </feMerge>
+              </filter>
+            </defs>
+            <path class="logo-aura" d="M83.3624 28.8859H64.2503L55.3688 17.6892H35.4135C15.908 17.6892 0 33.6121 0 53.1923C0 72.7724 15.908 88.6954 35.4698 88.6954H54.5256L63.4071 99.892H83.4186C102.98 99.892 118.888 83.9691 118.888 64.389C118.888 44.8088 102.98 28.8859 83.4186 28.8859H83.3624ZM35.4698 35.4126H54.0759L62.9574 46.6093H83.4186C93.1995 46.6093 101.182 54.5989 101.182 64.389C101.182 74.179 93.1995 82.1686 83.4186 82.1686H64.7562L55.8747 70.972H35.4698C25.6889 70.972 17.7068 62.9824 17.7068 53.1923C17.7068 43.4022 25.6889 35.4126 35.4698 35.4126Z" fill="url(#cbPortalGradient)" filter="url(#cbPortalBlur)"/>
+            <path class="logo-core" d="M83.3624 28.8859H64.2503L55.3688 17.6892H35.4135C15.908 17.6892 0 33.6121 0 53.1923C0 72.7724 15.908 88.6954 35.4698 88.6954H54.5256L63.4071 99.892H83.4186C102.98 99.892 118.888 83.9691 118.888 64.389C118.888 44.8088 102.98 28.8859 83.4186 28.8859H83.3624ZM35.4698 35.4126H54.0759L62.9574 46.6093H83.4186C93.1995 46.6093 101.182 54.5989 101.182 64.389C101.182 74.179 93.1995 82.1686 83.4186 82.1686H64.7562L55.8747 70.972H35.4698C25.6889 70.972 17.7068 62.9824 17.7068 53.1923C17.7068 43.4022 25.6889 35.4126 35.4698 35.4126Z" fill="url(#cbPortalGradient)"/>
+          </svg>
+        </div>
+        <div class="cb-premium-sweep" aria-hidden="true"></div>
+        <div class="cb-energy-ring r1" aria-hidden="true"></div>
+        <div class="cb-energy-ring r2" aria-hidden="true"></div>
+        <div class="cb-energy-ring r3" aria-hidden="true"></div>
+        <div class="cb-light-thread t1" aria-hidden="true"></div>
+        <div class="cb-light-thread t2" aria-hidden="true"></div>
+        <div class="cb-light-thread t3" aria-hidden="true"></div>
+        <div class="cb-portal-center-pulse" aria-hidden="true"></div>
+        <div class="cb-portal-burst burst-one" aria-hidden="true"></div>
+        <div class="cb-portal-burst burst-two" aria-hidden="true"></div>
+        <span class="cb-portal-ray ray-1" aria-hidden="true"></span>
+        <span class="cb-portal-ray ray-2" aria-hidden="true"></span>
+        <span class="cb-portal-ray ray-3" aria-hidden="true"></span>
+        <span class="cb-portal-ray ray-4" aria-hidden="true"></span>
+        <span class="cb-portal-ray ray-5" aria-hidden="true"></span>
+        <span class="cb-portal-ray ray-6" aria-hidden="true"></span>
+
+        <article class="cb-module">
+          <div class="cb-module-inner">
+            <div class="cb-module-icon">
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M17 21v-2a4 4 0 0 0-4-4H7a4 4 0 0 0-4 4v2M10 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8ZM21 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <div>
+              <h3 class="cb-module-title">Acquiring Customers</h3>
+              <p class="cb-module-text">Users, referrals</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="cb-module">
+          <div class="cb-module-inner">
+            <div class="cb-module-icon">
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M8 2v4M16 2v4M3 10h18M5 4h14a2 2 0 0 1 2 2v13a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2Z" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <div>
+              <h3 class="cb-module-title">Managing Bookings</h3>
+              <p class="cb-module-text">Orders, quotes</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="cb-module">
+          <div class="cb-module-inner">
+            <div class="cb-module-icon">
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M12 8v5l3 2M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <div>
+              <h3 class="cb-module-title">Scheduling</h3>
+              <p class="cb-module-text">Manufacturing, transportation, installation</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="cb-module">
+          <div class="cb-module-inner">
+            <div class="cb-module-icon">
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z" stroke="currentColor" stroke-width="2"/>
+                <path d="m3.3 7 8.7 5 8.7-5M12 22V12" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <div>
+              <h3 class="cb-module-title">Managing Projects</h3>
+              <p class="cb-module-text">Properties, people</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="cb-module">
+          <div class="cb-module-inner">
+            <div class="cb-module-icon">
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M12 1v22M17 5H9.5a3.5 3.5 0 0 0 0 7H14a3.5 3.5 0 0 1 0 7H6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <div>
+              <h3 class="cb-module-title">Collecting Payments</h3>
+              <p class="cb-module-text">Invoices, subscriptions</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="cb-module">
+          <div class="cb-module-inner">
+            <div class="cb-module-icon">
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2M9 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8ZM22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <div>
+              <h3 class="cb-module-title">Paying Vendors</h3>
+              <p class="cb-module-text">Contractors, employees</p>
+            </div>
+          </div>
+        </article>
+
+        <!-- Rotating live-data widget: small, generic, and possibility-focused -->
+        <aside class="cb-live-widget" aria-label="Example software outcome widget">
+          <div class="cb-live-topline">
+            <span id="cbWidgetLabel">Active Users</span>
+            <span class="cb-live-status" aria-hidden="true"></span>
+          </div>
+          <strong class="cb-live-value" id="cbWidgetValue">2,842</strong>
+          <small class="cb-live-trend" id="cbWidgetTrend">▲ +8.2% this month</small>
+          <div class="cb-live-bars" aria-hidden="true">
+            <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+          </div>
+        </aside>
+      </div>
+    </div>
+
+        <!-- Main headline, CTA buttons, and feature strip -->
+    <div class="cb-wrap">
+      <div class="cb-copy">
+        <div class="cb-kicker">
+          <span>Software Possibility Gateway</span>
+          Build what your business needs next
+        </div>
+
+        <h1 class="cb-title">
+          Breaking Down <strong>Barriers</strong> to
+          <span class="cb-nowrap">Software Development</span>
+        </h1>
+
+        <p class="cb-subtitle">
+          Turn your ideas into powerful software. Whether you build it yourself or we build it with you,
+          possibilities are limitless with CodeBuddy.
+        </p>
+
+        <div class="cb-actions">
+          <a class="cb-button cb-button-primary" href="#schedule">
+            Schedule a Meeting
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </a>
+
+          <a class="cb-button cb-button-secondary" href="#explore">
+            Explore Possibilities
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </a>
+        </div>
+
+        <div class="cb-message" aria-live="polite">
+          <span class="cb-message-dot" aria-hidden="true"></span>
+          <span class="cb-message-text" id="cbMessageText">You bring the ideas and business expertise.</span>
+        </div>
+      </div>
+
+      <div class="cb-visual-spacer" aria-hidden="true"></div>
+
+      <div class="cb-feature-row" id="explore" aria-label="Software categories you can build">
+        <div class="cb-feature-track">
+        <div class="cb-feature">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M4 5h16v14H4V5ZM8 9l-3 3 3 3M16 9l3 3-3 3M14 8l-4 8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          <span>Build Web Apps</span>
+        </div>
+
+        <div class="cb-feature">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M6 6h15l-2 8H8L6 3H3M9 20a1 1 0 1 0 0-2 1 1 0 0 0 0 2ZM18 20a1 1 0 1 0 0-2 1 1 0 0 0 0 2Z" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          <span>E-Commerce</span>
+        </div>
+
+        <div class="cb-feature">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M17.5 19H7a5 5 0 1 1 .7-9.95A6 6 0 0 1 19 11.2 3.9 3.9 0 0 1 17.5 19Z" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          <span>SaaS Platforms</span>
+        </div>
+
+        <div class="cb-feature">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M4 10h16l-1-5H5l-1 5ZM6 10v9h12v-9M9 19v-5h6v5M4 10l2 3 3-3 3 3 3-3 3 3 2-3" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          <span>Marketplace</span>
+        </div>
+
+        <div class="cb-feature">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M8 2h8a2 2 0 0 1 2 2v16a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2ZM11 18h2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+          </svg>
+          <span>Mobile Apps</span>
+        </div>
+
+        <div class="cb-feature">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M4 19V5M4 19h16M8 16v-5M12 16V8M16 16v-3M20 16V6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+          </svg>
+          <span>Dashboards</span>
+        </div>
+
+        <div class="cb-feature">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M12 2 9.7 8.7 3 11l6.7 2.3L12 20l2.3-6.7L21 11l-6.7-2.3L12 2ZM19 17l-.8 2.2L16 20l2.2.8L19 23l.8-2.2L22 20l-2.2-.8L19 17Z" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          <span>AI Integrations</span>
+        </div>
+
+        <div class="cb-feature">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M12 13a1 1 0 1 0 0-2 1 1 0 0 0 0 2ZM19 13a1 1 0 1 0 0-2 1 1 0 0 0 0 2ZM5 13a1 1 0 1 0 0-2 1 1 0 0 0 0 2Z" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+            <path d="M12 22a10 10 0 1 0 0-20 10 10 0 0 0 0 20Z" stroke="currentColor" stroke-width="1.8"/>
+          </svg>
+          <span>And More</span>
+        </div>
+        <div class="cb-feature" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M4 5h16v14H4V5ZM8 9l-3 3 3 3M16 9l3 3-3 3M14 8l-4 8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          <span>Build Web Apps</span>
+        </div>
+
+        <div class="cb-feature" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M6 6h15l-2 8H8L6 3H3M9 20a1 1 0 1 0 0-2 1 1 0 0 0 0 2ZM18 20a1 1 0 1 0 0-2 1 1 0 0 0 0 2Z" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          <span>E-Commerce</span>
+        </div>
+
+        <div class="cb-feature" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M17.5 19H7a5 5 0 1 1 .7-9.95A6 6 0 0 1 19 11.2 3.9 3.9 0 0 1 17.5 19Z" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          <span>SaaS Platforms</span>
+        </div>
+
+        <div class="cb-feature" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M4 10h16l-1-5H5l-1 5ZM6 10v9h12v-9M9 19v-5h6v5M4 10l2 3 3-3 3 3 3-3 3 3 2-3" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          <span>Marketplace</span>
+        </div>
+
+        <div class="cb-feature" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M8 2h8a2 2 0 0 1 2 2v16a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2ZM11 18h2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+          </svg>
+          <span>Mobile Apps</span>
+        </div>
+
+        <div class="cb-feature" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M4 19V5M4 19h16M8 16v-5M12 16V8M16 16v-3M20 16V6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+          </svg>
+          <span>Dashboards</span>
+        </div>
+
+        <div class="cb-feature" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M12 2 9.7 8.7 3 11l6.7 2.3L12 20l2.3-6.7L21 11l-6.7-2.3L12 2ZM19 17l-.8 2.2L16 20l2.2.8L19 23l.8-2.2L22 20l-2.2-.8L19 17Z" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          <span>AI Integrations</span>
+        </div>
+
+        <div class="cb-feature" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M12 13a1 1 0 1 0 0-2 1 1 0 0 0 0 2ZM19 13a1 1 0 1 0 0-2 1 1 0 0 0 0 2ZM5 13a1 1 0 1 0 0-2 1 1 0 0 0 0 2Z" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+            <path d="M12 22a10 10 0 1 0 0-20 10 10 0 0 0 0 20Z" stroke="currentColor" stroke-width="1.8"/>
+          </svg>
+          <span>And More</span>
+        </div>
+        </div>
+      </div>
+    </div>
+
+    <a class="cb-scroll-cue" href="#explore" aria-label="Scroll to explore possibilities">
+      <span></span>
+      Scroll to Explore
+    </a>
+  </section>
+
+  <!-- CodeBuddy Hero JavaScript -->
+  <script src="script.js" defer></script>
+</body>
+</html>
